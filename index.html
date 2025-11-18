@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آلة حاسبة ذكية</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <h1>آلة حاسبة ذكية</h1>
+      <div class="input-group">
+        <label for="num1">الرقم الأول:</label>
+        <input type="number" id="num1" step="any" placeholder="أدخل الرقم الأول" />
+      </div>
+      <div class="input-group">
+        <label for="num2">الرقم الثاني:</label>
+        <input type="number" id="num2" step="any" placeholder="أدخل الرقم الثاني" />
+      </div>
+      
+      <div class="operations">
+        <button onclick="calculate('+')">+ جمع</button>
+        <button onclick="calculate('-')">- طرح</button>
+        <button onclick="calculate('*')">× ضرب</button>
+        <button onclick="calculate('/')">÷ قسمة</button>
+        <button onclick="calculate('**')">^ أس</button>
+      </div>
+      
+      <div class="result-section">
+        <h2>النتيجة:</h2>
+        <div id="result" class="result-box"></div>
+      </div>
+      
+      <div class="comparison-section">
+        <h2>المقارنة بين الرقمين:</h2>
+        <div id="comparison" class="result-box"></div>
+      </div>
+      
+      <div class="number-status">
+        <h2>حالة الأرقام:</h2>
+        <div id="numberStatus" class="result-box"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+
